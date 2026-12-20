@@ -222,4 +222,4 @@ Research interests:
 - Graph Algorithms
 - Computational Mathematics
 
-The software was implemented and tested as a personal learning and computational graph theory project with AI-assisted programming guidance.
+The software was implemented and tested as a personal learning.
